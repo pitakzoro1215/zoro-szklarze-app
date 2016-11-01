@@ -5,4 +5,4 @@ import './Place.css'
 
 export default (props) =>
 
-        <div className="place">{props.label}</div>
+        <div style={{fontSize: '20px'}} className="place">{props.label}</div>
